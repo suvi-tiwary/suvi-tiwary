@@ -13,3 +13,30 @@
 ---
 
 ## 🚀 About Me
+
+```python
+class SuviTiwary:
+    def __init__(self):
+        self.name = "Suvi Tiwary"
+        self.role = "AI / GenAI Developer & Full Stack Engineer"
+        self.education = "B.Tech 3rd Year"
+        self.location = "India 🇮🇳"
+        
+        self.mission = "Turning ideas into real-world, intelligent products."
+        self.mindset = ["Learn", "Build", "Ship", "Improve", "Scale"]
+        
+        self.current_focus = [
+            "Agentic AI & Multi-step Workflows (LangChain, LangGraph)",
+            "RAG Pipelines, Vector Search & Context-Aware Apps",
+            "LLM Integration & Advanced Prompt Engineering",
+            "Scalable Full-Stack SaaS Applications (React, Node, FastAPI)"
+        ]
+        
+        self.philosophy = "Projects > Certificates > CGPA"
+
+    def build_something_meaningful(self):
+        return "Let's connect and engineer the future! 🚀"
+
+# Instantiate and build
+suvi = SuviTiwary()
+suvi.build_something_meaningful()
