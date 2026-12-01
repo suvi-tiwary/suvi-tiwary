@@ -1,2 +1,123 @@
-# SUVI TIWARY### AI ENGINEER IN PROGRESS. PRODUCT BUILDER BY MINDSET.# 👋 Hey, I'm Suvi Tiwary### 🤖 AI / GenAI Developer | Full Stack Developer**Building intelligent applications. Turning ideas into real-world products.**<p align="left">  <a href="https://github.com/suvi-tiwary">GitHub</a> &nbsp; / &nbsp;  <a href="https://www.linkedin.com/in/suvi-tiwari-780556356/">LinkedIn</a> &nbsp; / &nbsp;  <a href="mailto:suvikumari345@gmail.com">Email</a>  <img src="https://img.shields.io/badge/AI%20%26%20GenAI-Developer-8A2BE2?style=for-the-badge" />  <img src="https://img.shields.io/badge/Full%20Stack-Developer-007ACC?style=for-the-badge" />  <img src="https://img.shields.io/badge/B.Tech-3rd%20Year-orange?style=for-the-badge" /></p>---### 01 / THE PERSON BEHIND THE CODEHey! I'm Suvi, a third-year B.Tech student exploring the intersection of **Artificial Intelligence and Software Engineering.**## 🚀 About MeI enjoy taking an idea, breaking it down, understanding the engineering behind it, and turning it into something people can actually use.I'm a B.Tech student and developer passionate about building **AI-powered products and intelligent software systems**.Currently exploring:- 🧠 Exploring **Generative AI, Agentic AI, and LLM-powered systems**- 🤖 Building AI agents using **LangChain and LangGraph**- 🔍 Working with **RAG pipelines, vector search, and LLM integration**- 💻 Developing full-stack applications and scalable backend APIs- ⚡ Turning technical ideas into practical, usable products- 🎯 Focused on becoming an independent engineer who builds and ships products.- **Agentic AI** — intelligent agents, workflows and tool calling.- **RAG Systems** — retrieval pipelines and context-aware applications.- **LLM Engineering** — building applications around language models.- **Full Stack Engineering** — building complete products from frontend to backend.My goal isn't to know every technology. It's to know how to use the right ones to solve meaningful problems.> **My approach:** Learn → Build → Ship → Improve → Scale.---### 02 / MY ENGINEERING TOOLKIT## 🛠️ Tech Stack & Tools**01 — APPLICATION DEVELOPMENT**### 🌐 Full Stack Development<p><img src="https://skillicons.dev/icons?i=js,react,tailwind,nodejs,express,mongodb,git,github" /><p align="left">  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,mongodb,git,github,vscode" /></p>**02 — AI & INTELLIGENT SYSTEMS**### 🤖 AI / Machine Learning / GenAI<p><img src="https://skillicons.dev/icons?i=python" /><p align="left">  <img src="https://skillicons.dev/icons?i=python" /></p>`LangChain` &nbsp; `LangGraph` &nbsp; `RAG` &nbsp; `AI Agents` &nbsp; `LLM Integration` &nbsp; `Prompt Engineering`<p align="left">  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" />  <img src="https://img.shields.io/badge/LangGraph-6B46C1?style=flat-square" />  <img src="https://img.shields.io/badge/RAG-FF6F00?style=flat-square" />  <img src="https://img.shields.io/badge/AI%20Agents-8A2BE2?style=flat-square" />  <img src="https://img.shields.io/badge/LLM%20Integration-00897B?style=flat-square" />  <img src="https://img.shields.io/badge/Prompt%20Engineering-3949AB?style=flat-square" /></p>**03 — BACKEND & INFRASTRUCTURE**### ⚙️ Backend & Development Tools`Python` &nbsp; `FastAPI` &nbsp; `Node.js` &nbsp; `REST APIs` &nbsp; `MongoDB` &nbsp; `Firebase`- Python • Node.js • Express.js- REST APIs • FastAPI- MongoDB • Firebase- Git • GitHub • VS Code- React • Tailwind CSS---### 03 / THINGS I LIKE BUILDING## 💡 What I'm Building| DOMAIN | WHAT INTERESTS ME ||:---|:---|| AI Agents | Systems that reason, use tools and execute workflows || RAG Engineering | Making information accessible and useful || AI Applications | Bringing intelligence into everyday software || Full Stack | Building complete, functional applications || SaaS | Turning useful solutions into real products || Area | Focus ||---|---|| 🤖 Agentic AI | Autonomous agents and multi-step workflows || 🧠 RAG Systems | Context-aware applications and document intelligence || 🔗 LLM Applications | Intelligent chatbots and AI integrations || 🌐 Full Stack | End-to-end web applications || 🚀 SaaS Products | Scalable products that solve real problems |---### 04 / THE GITHUB ACTIVITY## 📊 GitHub Activity<p align="center">  <img src="https://streak-stats.demolab.com?user=suvi-tiwary&theme=tokyonight&hide_border=true&border_radius=8&date_format=M%20Y" width="55%" />  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suvi-tiwary&layout=compact&theme=tokyonight&hide_border=true" /></p><p align="center">  <img width="42%" src="https://streak-stats.demolab.com?user=suvi-tiwary&theme=tokyonight&hide_border=true&border_radius=8" /></p>---### 05 / BEYOND THE CODE## 🎯 My MindsetI believe good engineering is not about collecting frameworks.> "Don't just collect technologies. Build something meaningful with them."It's about understanding problems, experimenting, building, failing, and improving until something works.I believe in learning by building, experimenting with new technologies, solving actual problems, and continuously improving.**Projects over certificates. Execution over excuses.****Projects > Certificates > CGPA**---### 06 / LET'S BUILD SOMETHING## 🤝 Let's ConnectOpen to meaningful collaborations, AI/GenAI internships, freelance opportunities and interesting engineering projects.I'm open to collaborating on interesting projects, AI/GenAI opportunities, internships, and freelance work.<p align="left"><a href="https://www.linkedin.com/in/suvi-tiwari-780556356/"><img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a><a href="mailto:suvikumari345@gmail.com"><img src="https://img.shields.io/badge/EMAIL-MESSAGE%20ME-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white" /></a>  <a href="mailto:suvikumari345@gmail.com">    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />  </a>  <a href="https://github.com/suvi-tiwary">    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />  </a>  <a href="https://www.linkedin.com/in/suvi-tiwari-780556356/">    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />  </a></p>📍 India---<p align="center">  <b>⚡ Building today. Innovating tomorrow. 🚀</b></p><p align="center">  <sub>DESIGNED BY CURIOSITY. BUILT WITH CODE. DRIVEN BY POSSIBILITY.</sub>  <i>Thanks for visiting my profile!</i> ❤️</p>
-0 commit commentsComments0 (0)Lock conversationCommentSubscribeYou're not receiving notifications fr
+# 👋 Hi there, I'm **Suvi Tiwary**
+
+### 🤖 AI / GenAI Developer | Full Stack Engineer | Product Builder
+**Building intelligent applications. Turning ideas into real-world products.**
+
+<p align="left">
+  <a href="https://github.com/suvi-tiwary"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/suvi-tiwari-780556356/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:suvikumari345@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/AI%20%26%20GenAI-Developer-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Full%20Stack-Developer-007ACC?style=flat-square" />
+  <img src="https://img.shields.io/badge/B.Tech-3rd%20Year-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Freelance-green?style=flat-square" />
+</p>
+
+---
+
+## 🚀 About Me
+
+Hey! I'm Suvi, a third-year B.Tech student exploring the intersection of **Artificial Intelligence and Software Engineering**. 
+
+I enjoy taking an idea, breaking it down, understanding the engineering behind it, and turning it into something people can actually use. My goal isn't to know every technology, but to know how to use the right ones to solve meaningful problems.
+
+> **My Approach:** Learn → Build → Ship → Improve → Scale.
+
+---
+
+## 🛠️ Engineering Toolkit
+
+**💻 Languages & Core**  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,json" />
+</p>
+
+**⚛️ Frontend Development**  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vscode" />
+</p>
+
+**⚙️ Backend & Infrastructure**  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,firebase,git,github" />
+</p>
+
+**🧠 AI / GenAI / Machine Learning**  
+<p align="left">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-6B46C1?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG%20Pipelines-FF6F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI%20Agents-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLM%20Integration-00897B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-3949AB?style=flat-square" />
+</p>
+
+---
+
+## 💡 What I'm Building & Exploring
+
+| Domain | Focus Area |
+| :--- | :--- |
+| 🤖 **Agentic AI** | Building autonomous agents, multi-step workflows, and tool-calling systems. |
+| 🧠 **RAG Engineering** | Designing retrieval pipelines, vector search, and context-aware applications. |
+| 🔗 **LLM Applications** | Creating intelligent chatbots, summarizers, and seamless AI integrations. |
+| 🌐 **Full Stack SaaS** | Developing end-to-end, scalable web applications that solve real problems. |
+
+---
+
+## 🚀 Featured Projects
+*(💡 Pro Tip: Replace these placeholders with your actual top 2-3 projects. Execution > Certificates!)*
+
+- **[Project Name 1](#)** 🌟  
+  *A brief 1-2 line description of the problem it solves and what it does.*  
+  `Python` `LangChain` `React` `FastAPI`
+
+- **[Project Name 2](#)** 🔥  
+  *A brief 1-2 line description of the RAG pipeline or AI agent you built.*  
+  `Node.js` `MongoDB` `LangGraph` `Tailwind CSS`
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=suvi-tiwary&theme=tokyonight&hide_border=true&show_icons=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suvi-tiwary&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=suvi-tiwary&theme=tokyonight&hide_border=true&border_radius=8" width="80%" />
+</p>
+
+---
+
+## 🎯 My Mindset
+
+> *"Don't just collect technologies. Build something meaningful with them."*
+
+I believe good engineering is about understanding problems, experimenting, building, failing, and improving until something works. 
+
+🔥 **Projects > Certificates > CGPA**
+
+---
+
+## 🤝 Let's Connect
+
+I'm always open to meaningful collaborations, AI/GenAI internships, freelance opportunities, and interesting engineering projects. Let's build something great together!
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/suvi-tiwari-780556356/">
+    <img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:suvikumari345@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL_ME-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <b>⚡ Building today. Innovating tomorrow. 🚀</b><br/>
+  <sub>DESIGNED BY CURIOSITY. BUILT WITH CODE. DRIVEN BY POSSIBILITY.</sub><br/>
+  <i>Thanks for visiting my profile!</i> ❤️
+</p>
