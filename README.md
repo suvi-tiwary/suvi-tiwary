@@ -41,7 +41,7 @@ engineer = {
 
 ![My Skills](https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,redis,postgres)
 
-### 🧠 AI / ML / GenAI / agentic ai 
+### 🧠 AI / ML / GenAI 
 
 ![My Skills](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)
 
