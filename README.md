@@ -1,5 +1,5 @@
 # 👋 Hi there, I'm **Suvi Tiwary**
-s
+
 ### 🤖 AI / GenAI Developer | Full Stack Engineer | Product Builder
 
 **Building intelligent applications. Turning ideas into real-world products.**
